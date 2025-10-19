@@ -1,0 +1,288 @@
+/* =========================================
+   Global Reset & Variables
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #333;
+    --accent-color: #fff;
+    --bg-color: #f8f9fa;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --success-color: #28a745;
+    --error-color: #dc3545;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+/* =========================================
+   Header
+========================================= */
+.header {
+    background: var(--accent-color);
+    width: 100%;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 2px 6px var(--shadow-color);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: 500;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Hamburger Menu (for mobile view) */
+.hamburger {
+    display: none;
+    background: transparent;
+    border: 0;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--secondary-color);
+}
+
+/* =========================================
+   Hero Section
+========================================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 80px 20px;
+    background-color: var(--primary-color);
+    gap: 40px;
+    color: #fff;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 2.6rem;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.hero-content p {
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.hero a {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--primary-color);
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hero a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.hero img {
+    max-width: 45%;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px var(--shadow-color);
+}
+
+/* =========================================
+   Feature Section
+========================================= */
+.feature {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.feature-box {
+    background: var(--bg-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px var(--shadow-color);
+}
+
+.feature-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.feature-box p {
+    color: var(--secondary-color);
+    font-size: 1rem;
+}
+
+/* =========================================
+   Pricing Section
+========================================= */
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 60px 20px;
+    background: var(--bg-color);
+    text-align: center;
+}
+
+.plan {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px var(--shadow-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--shadow-color);
+}
+
+.plan h3 {
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.features-list p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+}
+
+.features-list i {
+    color: var(--success-color);
+    margin-right: 8px;
+}
+
+/* =========================================
+   Footer
+========================================= */
+.footer {
+    background: var(--accent-color);
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #eaeaea;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+}
+
+/* =========================================
+   Utility Classes
+========================================= */
+.text-center {
+    text-align: center;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   Responsive Design
+========================================= */
+
+/* Tablet adjustments */
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Mobile view adjustments */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .header {
+        padding: 12px 16px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 16px;
+        gap: 16px;
+    }
+
+    .hero img {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+}
